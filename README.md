@@ -92,19 +92,15 @@ informa ao final tudo que encontrou de inconsistente.
 ## 📊 Estatísticas GitHub
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Adri778&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatisticas do GitHub" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Adri778&layout=compact&langs_count=7&theme=tokyonight" alt="Linguagens mais usadas" />
+  <img src="https://streak-stats.demolab.com?user=Adri778&theme=tokyonight" alt="Sequencia de contribuicoes no GitHub" />
 </div>
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=Adri778&theme=tokyonight" alt="Sequencia de contribuicoes" />
-</div>
-
-## 🌟 Atividade Recente
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Adri778&theme=tokyo-night" alt="Grafico de atividade" />
-</div>
+<!-- Removidos em 01/12/2026 porque os servicos sairam do ar:
+       github-readme-stats.vercel.app        -> HTTP 503, DEPLOYMENT_PAUSED
+       github-readme-activity-graph.vercel.app -> HTTP 402, Payment required
+     Estavam fora para todos os usuarios, nao so para este perfil.
+     Imagem quebrada em perfil publico passa impressao de descuido, entao
+     saem ate que voltem — ou ate hospedarmos a nossa propria instancia. -->
 
 ## 🤝 Vamos nos conectar?
 
